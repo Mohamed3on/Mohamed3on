@@ -4,11 +4,11 @@ Software engineer in Berlin. I build tools that help me (and others) make better
 
 ## What I'm working on
 
+- [**BJJ Stats**](https://bjjstats.app) — BJJ athlete rankings from Smoothcomp, AJP, IBJJF and ADCC results, without walkovers
 - [**SquadStat**](https://squadstat.com) — Football scouting dashboards built on Transfermarkt data: form, value, injuries
 - [**TrueScore**](https://github.com/Mohamed3on/truescore) — Ratings that mean something, on Google Maps, Amazon, Booking, IMDb and 20+ other sites
-- [**BJJ Stats**](https://bjjstats.app) — BJJ athlete rankings from Smoothcomp, AJP, IBJJF and ADCC results, without walkovers
-- [**Tech Cities**](https://techcities.app) — The best cities for software engineers by salary, tax and cost of living
 - [**Sofa**](https://github.com/Mohamed3on/sofa) — Cuts an IPTV subscription down to the channels you actually watch
+- [**Tech Cities**](https://techcities.app) — The best cities for software engineers by salary, tax and cost of living
 - [**NutriData**](https://github.com/Mohamed3on/NutriData) — Protein per euro and other nutrition metrics on Rewe, Mercadona and Amazon
 - [**Topcasts**](https://github.com/Mohamed3on/Topcasts-web) — Discover and track the best podcast episodes
 - [**Tribe Finder**](https://tribefinder.app) — See where the people you follow on Twitter are based
