@@ -16,7 +16,6 @@ Software engineer in Berlin. I build tools that help me (and others) make better
 ## Other Projects
 
 - [**Flathunter**](https://github.com/Mohamed3on/flathunter) — Bot that finds, scores and applies for flats in Germany
-- [**IMDb Top Titles**](https://github.com/Mohamed3on/IMDb-Top-Titles) — Ranks IMDb titles by likes minus dislikes
 - [**Blog**](https://mohamed3on.com/) — Personal blog
 
 ## Connect
