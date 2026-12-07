@@ -8,7 +8,7 @@ Software engineer in Berlin. I build tools that help me (and others) make better
 - [**BJJ Stats**](https://bjjstats.app) — BJJ athlete rankings from Smoothcomp, AJP, IBJJF and ADCC results, without walkovers
 - [**SquadStat**](https://squadstat.com) — Football scouting dashboards built on Transfermarkt data: form, value, injuries
 - [**TrueScore**](https://github.com/Mohamed3on/truescore) — Ratings that mean something, on Google Maps, Amazon, Booking, IMDb and 20+ other sites
-- [**Sofa**](https://github.com/Mohamed3on/sofa) — Cuts an IPTV subscription down to the channels you actually watch
+- [**Sofa**](https://github.com/Mohamed3on/sofa) — Self-hosted TV hub and Fire TV app: live matches by league, best-quality streams with auto-failover, movies & shows with TrueScore rankings
 - [**NutriData**](https://github.com/Mohamed3on/NutriData) — Protein per euro and other nutrition metrics on Rewe, Mercadona and Amazon
 - [**Topcasts**](https://github.com/Mohamed3on/Topcasts-web) — Discover and track the best podcast episodes
 - [**Tribe Finder**](https://tribefinder.app) — See where the people you follow on Twitter are based
